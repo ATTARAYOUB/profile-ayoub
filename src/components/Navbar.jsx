@@ -4,11 +4,10 @@ import { FiMenu, FiX, FiCode } from 'react-icons/fi'
 const NAV_LINKS = [
   { label: 'Home',           href: '#home' },
   { label: 'About',          href: '#about' },
+  { label: 'Services',       href: '#services' },
+  { label: 'Projects',       href: '#projects' },
   { label: 'Experience',     href: '#experience' },
   { label: 'Skills',         href: '#skills' },
-  { label: 'Healthcare',     href: '#healthcare' },
-  { label: 'Projects',       href: '#projects' },
-  { label: 'Freelance',      href: '#freelance' },
   { label: 'Certifications', href: '#certifications' },
   { label: 'FAQ',            href: '#faq' },
   { label: 'Contact',        href: '#contact' },

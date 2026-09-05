@@ -78,8 +78,8 @@ export default function Projects() {
           <h2 className="section-title">What I've Built</h2>
           <div className="accent-bar" />
           <p className="section-subtitle">
-            A selection of projects that demonstrate my backend, full‑stack, and healthcare‑oriented
-            engineering skills.
+            A selection of projects demonstrating my backend, full‑stack, and software
+            engineering skills across different domains and technologies.
           </p>
         </div>
 

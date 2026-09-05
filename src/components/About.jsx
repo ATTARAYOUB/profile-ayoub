@@ -4,20 +4,19 @@ import {
   FiCode, FiCheckCircle
 } from 'react-icons/fi'
 import { HiAcademicCap } from 'react-icons/hi'
-import { MdLocalHospital } from 'react-icons/md'
 
 const HIGHLIGHTS = [
   {
     icon:  <FiCode size={18} />,
     color: 'icon-box',
-    title: 'Backend & Full‑Stack',
-    desc:  'Java, Spring Boot, Python, Django, Flask, Node.js, Flutter, React',
+    title: 'Full-Stack Development',
+    desc:  'Java, Spring Boot, Python, Django, Flask, Node.js, React, Flutter',
   },
   {
-    icon:  <MdLocalHospital size={18} />,
+    icon:  <FiGlobe size={18} />,
     color: 'icon-box-teal',
-    title: 'Healthcare IT',
-    desc:  'BD Rowa™ VMAX, Pyxis Medstation, HL7 Integration, Biomedical IT Systems',
+    title: 'Web & Digital Solutions',
+    desc:  'Websites, E-Commerce, APIs, Business Automation, Admin Panels',
   },
   {
     icon:  <FiBookOpen size={18} />,
@@ -70,20 +69,18 @@ export default function About() {
           {/* Left – Bio + languages + education */}
           <div>
             <p className="text-[#334155] leading-relaxed text-[1.02rem] mb-5">
-              I'm <strong className="text-[#0F172A]">Ayoub Attar</strong>, a Moroccan full‑stack
-              developer and Healthcare Technology Specialist with 5+ years of experience bridging
-              biomedical engineering and software development. I maintain critical medical automation
-              systems (BD Rowa™ VMAX 160, Pyxis Medstation) while building full‑stack applications
-              using Java, Python, Django, Flutter, and React.
+              I'm <strong className="text-[#0F172A]">Ayoub Attar</strong>, a Moroccan
+              Full-Stack Developer with 5+ years of experience building web applications,
+              APIs, databases, and digital solutions for businesses, startups, and organisations.
+              I work across the full technical stack — from frontend interfaces to backend
+              services, databases, and deployment.
             </p>
             <p className="text-[#334155] leading-relaxed text-[1.02rem] mb-5">
-              Currently completing my{' '}
-              <span className="inline-flex items-center gap-1 text-[#2563EB] font-medium">
-                <HiAcademicCap size={16} /> Licence ILSI
-              </span>{' '}
-              (Software Engineering & Information Systems) and holding 8 international certifications.
-              I bring a unique combination of healthcare technology operations and software engineering
-              to fast‑paced technical teams.
+              My core stack includes Java, Spring Boot, Python, Django, Flask, JavaScript,
+              React, Flutter, and SQL/NoSQL databases. I hold 8 international certifications
+              and am currently completing my Licence ILSI (Software Engineering &amp;
+              Information Systems). I take on freelance, contract, part-time, and full-time
+              opportunities — remote-friendly and open to relocation.
             </p>
 
             {/* Languages */}
@@ -179,12 +176,12 @@ export default function About() {
               <h3 className="font-semibold text-[#0F172A] text-base mb-3">What I Bring</h3>
               <ul className="space-y-2">
                 {[
-                  'Deep domain knowledge in hospital pharmacy automation (BD Rowa, Pyxis)',
-                  'Reliable, maintainable code for clinical environments',
-                  'Bridge between clinical/biomed teams and software engineers',
+                  'Complete technical stack: frontend, backend, APIs, databases, deployment',
+                  'Business-focused solutions designed around real requirements',
+                  'Reliable, clean, and maintainable code',
                   '8 international certifications across software, data, and AI',
                   'Clear communication in Arabic, English, and French',
-                  'Proven ability to work across multiple hospital sites simultaneously',
+                  'Flexible engagement: freelance, contract, part-time, or full-time',
                 ].map((item, i) => (
                   <li key={i} className="flex items-start gap-2 text-sm text-[#334155]">
                     <FiCheckCircle size={14} className="text-[#2563EB] flex-shrink-0 mt-0.5" />

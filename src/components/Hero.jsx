@@ -1,50 +1,47 @@
 import React from 'react'
 import {
   FiArrowRight, FiMail, FiMapPin, FiGithub,
-  FiLinkedin, FiCode, FiCpu, FiLayers
+  FiLinkedin, FiCode, FiLayers, FiGlobe
 } from 'react-icons/fi'
-import {
-  MdLocalHospital, MdOutlineIntegrationInstructions,
-  MdOutlineHealthAndSafety, MdOutlineBiotech
-} from 'react-icons/md'
+import { MdOutlineIntegrationInstructions } from 'react-icons/md'
 
 /* ── Highlights ─────────────────────────────────────────── */
 const HIGHLIGHTS = [
   {
-    icon:  <MdLocalHospital size={15} />,
-    text:  'Hospital Pharmacy Automation — BD Rowa & Pyxis Systems',
+    icon: <FiCode size={15} />,
+    text: 'Full-Stack Web Applications — Java · Spring Boot · Python · Django · React',
   },
   {
-    icon:  <MdOutlineIntegrationInstructions size={15} />,
-    text:  'Healthcare IT & System Integration (HL7, CCE, HIS)',
+    icon: <FiLayers size={15} />,
+    text: 'REST APIs · Databases · Authentication · Dashboards · Admin Panels',
   },
   {
-    icon:  <FiLayers size={15} />,
-    text:  'Installation & Maintenance Missions — University Hospitals',
+    icon: <FiGlobe size={15} />,
+    text: 'Business Websites · E-Commerce · Landing Pages · Mobile Apps',
   },
   {
-    icon:  <FiCode size={15} />,
-    text:  'Java · Python · Django · Spring Boot · Flutter · React',
+    icon: <MdOutlineIntegrationInstructions size={15} />,
+    text: 'Third-Party Integrations · Payment APIs · Business Automation Tools',
   },
   {
-    icon:  <MdOutlineHealthAndSafety size={15} />,
-    text:  'Critical Clinical Environments — CHU Marrakech, Fès, Rabat',
+    icon: <FiMapPin size={15} />,
+    text: 'Remote-Friendly · Available for Freelance, Contract & Full-Time',
   },
 ]
 
 /* ── Stats ──────────────────────────────────────────────── */
 const STATS = [
-  { value: '4+',    label: 'Years\nExperience' },
-  { value: '15+',   label: 'Projects\nDelivered' },
-  { value: '2+',    label: 'CHU\nEnvironments' },
-  { value: '5+',    label: 'Systems\nDeployed' },
+  { value: '4+',  label: 'Years\nExperience' },
+  { value: '15+', label: 'Projects\nDelivered' },
+  { value: '10+', label: 'Services\nOffered' },
+  { value: '8',   label: 'Certifications\nEarned' },
 ]
 
 /* ── Specialty tags ─────────────────────────────────────── */
 const SPECIALTIES = [
-  { icon: <MdLocalHospital size={11} />,            label: 'Hospital Pharmacy Automation' },
-  { icon: <MdOutlineIntegrationInstructions size={11} />, label: 'System Integration'    },
-  { icon: <MdOutlineHealthAndSafety size={11} />,   label: 'Healthcare IT'              },
+  { icon: <FiCode size={11} />,                           label: 'Full-Stack Development' },
+  { icon: <FiGlobe size={11} />,                          label: 'Website & E-Commerce'   },
+  { icon: <MdOutlineIntegrationInstructions size={11} />, label: 'APIs & Integrations'    },
 ]
 
 export default function Hero() {
@@ -66,7 +63,7 @@ export default function Hero() {
             {/* Available badge */}
             <div className="available-badge inline-flex mb-6">
               <span className="available-dot" />
-              <span>Open to International Opportunities</span>
+              <span>Open to Freelance &amp; Contract Work</span>
             </div>
 
             {/* H1 */}
@@ -74,21 +71,24 @@ export default function Hero() {
               className="font-bold leading-[1.12] mb-5 text-white"
               style={{ fontFamily: 'Poppins, sans-serif', fontSize: 'clamp(2rem, 4vw, 3.1rem)' }}
             >
-              Full‑Stack Engineer{' '}
-              <span className="text-gradient-light">Specializing in</span>{' '}
-              Hospital Pharmacy{' '}
-              <span className="text-[#06B6D4]">Automation</span>{' '}
+              Full‑Stack Developer{' '}
+              <span className="text-gradient-light">Building</span>{' '}
+              Modern{' '}
+              <span className="text-[#06B6D4]">Websites</span>
+              {', '}
+              <span className="text-[#06B6D4]">Web Apps</span>{' '}
               <span className="text-white">&amp;</span>{' '}
-              <span className="text-[#06B6D4]">Healthcare IT</span>
+              <span className="text-gradient-light">Digital Solutions</span>
             </h1>
 
             {/* Sub-headline */}
-            <p className="text-[#94A3B8] leading-relaxed mb-8 max-w-lg"
-              style={{ fontSize: 'clamp(0.9rem, 1.5vw, 1.05rem)' }}>
-              Full‑Stack Engineer with hands‑on experience in Healthcare IT, hospital pharmacy
-              automation, system integration, and critical clinical environments. Experienced in
-              maintaining and deploying BD Rowa and Pyxis systems while building secure and
-              reliable software solutions.
+            <p
+              className="text-[#94A3B8] leading-relaxed mb-8 max-w-lg"
+              style={{ fontSize: 'clamp(0.9rem, 1.5vw, 1.05rem)' }}
+            >
+              I help startups, businesses, and entrepreneurs build reliable digital products —
+              from websites and e-commerce platforms to full-stack applications, APIs,
+              automation tools, and custom software.
             </p>
 
             {/* Highlights */}
@@ -107,15 +107,15 @@ export default function Hero() {
 
             {/* CTAs */}
             <div className="flex flex-wrap gap-4 mb-8">
-              <button onClick={() => scrollTo('projects')} className="btn-primary">
-                View My Work <FiArrowRight size={15} />
+              <button onClick={() => scrollTo('services')} className="btn-primary">
+                Start a Project <FiArrowRight size={15} />
               </button>
               <button
-                onClick={() => scrollTo('freelance')}
+                onClick={() => scrollTo('projects')}
                 className="btn-secondary"
                 style={{ color: '#60A5FA', borderColor: '#60A5FA' }}
               >
-                Work With Me
+                View My Work
               </button>
             </div>
 
@@ -155,7 +155,7 @@ export default function Hero() {
                 aria-hidden="true"
               />
 
-              {/* ── Card ── */}
+              {/* Card */}
               <div
                 className="relative rounded-3xl overflow-hidden"
                 style={{
@@ -167,23 +167,18 @@ export default function Hero() {
                 }}
               >
                 {/* Top accent strip */}
-                <div
-                  className="h-[3px] w-full"
-                  style={{ background: 'linear-gradient(90deg, #2563EB, #06B6D4, #2563EB)' }}
-                />
+                <div className="h-[3px] w-full"
+                  style={{ background: 'linear-gradient(90deg, #2563EB, #06B6D4, #2563EB)' }} />
 
                 <div className="p-7">
-
-                  {/* ── Profile image ── */}
+                  {/* Profile image */}
                   <div className="flex flex-col items-center mb-6">
                     <div className="relative mb-4">
-                      {/* Outer glow ring */}
                       <div
                         className="absolute inset-0 rounded-full blur-md opacity-50"
                         style={{ background: 'linear-gradient(135deg, #2563EB, #06B6D4)', transform: 'scale(1.1)' }}
                         aria-hidden="true"
                       />
-                      {/* Border ring */}
                       <div
                         className="relative rounded-full p-[3px]"
                         style={{ background: 'linear-gradient(135deg, #2563EB, #06B6D4)' }}
@@ -192,7 +187,7 @@ export default function Hero() {
                           style={{ width: 110, height: 110 }}>
                           <img
                             src="/profile.png"
-                            alt="Ayoub Attar"
+                            alt="Ayoub Attar — Full-Stack Developer"
                             className="w-full h-full object-cover"
                             style={{ display: 'block' }}
                             onError={e => {
@@ -206,14 +201,12 @@ export default function Hero() {
                           />
                         </div>
                       </div>
-                      {/* Online dot */}
                       <span
                         className="absolute bottom-1 right-1 w-4 h-4 rounded-full border-2"
                         style={{ background: '#10B981', borderColor: '#0F172A' }}
                       />
                     </div>
 
-                    {/* Name & title */}
                     <h2
                       className="text-white font-bold text-center leading-tight mb-1"
                       style={{ fontFamily: 'Poppins, sans-serif', fontSize: '1.15rem' }}
@@ -221,10 +214,10 @@ export default function Hero() {
                       Ayoub Attar
                     </h2>
                     <p className="text-[#60A5FA] text-xs font-semibold text-center tracking-wide mb-1">
-                      Full‑Stack Engineer
+                      Full‑Stack Developer
                     </p>
                     <p className="text-[#94A3B8] text-xs text-center">
-                      Healthcare IT &amp; Hospital Automation
+                      Web &amp; Software Solutions
                     </p>
                     <div className="flex items-center gap-1.5 mt-2">
                       <FiMapPin size={11} className="text-[#64748B]" />
@@ -232,10 +225,10 @@ export default function Hero() {
                     </div>
                   </div>
 
-                  {/* ── Divider ── */}
+                  {/* Divider */}
                   <div className="h-px w-full mb-5" style={{ background: 'rgba(99,148,255,0.12)' }} />
 
-                  {/* ── Stats grid ── */}
+                  {/* Stats grid */}
                   <div className="grid grid-cols-2 gap-2.5 mb-5">
                     {STATS.map(s => (
                       <div
@@ -262,13 +255,13 @@ export default function Hero() {
                     ))}
                   </div>
 
-                  {/* ── Divider ── */}
+                  {/* Divider */}
                   <div className="h-px w-full mb-5" style={{ background: 'rgba(99,148,255,0.12)' }} />
 
-                  {/* ── Specialty pills ── */}
+                  {/* Specialties */}
                   <div className="mb-5">
                     <p className="text-[0.65rem] font-semibold uppercase tracking-widest text-[#475569] mb-2.5">
-                      Specializations
+                      What I Build
                     </p>
                     <div className="space-y-2">
                       {SPECIALTIES.map(sp => (
@@ -287,13 +280,13 @@ export default function Hero() {
                     </div>
                   </div>
 
-                  {/* ── Tech stack badges ── */}
+                  {/* Core Stack */}
                   <div>
                     <p className="text-[0.65rem] font-semibold uppercase tracking-widest text-[#475569] mb-2.5">
                       Core Stack
                     </p>
                     <div className="flex flex-wrap gap-1.5">
-                      {['Java', 'Spring Boot', 'Python', 'Django', 'Flutter', 'React'].map(t => (
+                      {['Java', 'Spring Boot', 'Python', 'Django', 'React', 'Flutter'].map(t => (
                         <span
                           key={t}
                           className="text-[0.7rem] px-2.5 py-1 rounded-full font-medium"

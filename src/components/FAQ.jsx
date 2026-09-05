@@ -3,41 +3,54 @@ import { FiMessageCircle, FiChevronDown, FiChevronUp, FiUser } from 'react-icons
 
 const QA = [
   {
-    q: 'What roles are you currently looking for?',
-    a: "I'm looking for backend or full‑stack engineer roles in healthtech, medtech, hospital IT, or data‑intensive products. I'm open to remote work and relocation, especially in the EU and GCC.",
+    q: 'What services do you offer?',
+    a: "I offer full-stack web development, website creation, e-commerce development, UI/frontend development, business automation tools, API & system integration, database development, security & maintenance, desktop apps, mobile apps (Flutter), and social media management.",
   },
   {
     q: 'What is your tech stack?',
-    a: 'My core stack is Java (Spring, Spring Boot, Hibernate) and Python (Django, Flask), with strong SQL/NoSQL database skills. I also work with Flutter for mobile and modern frontend technologies (HTML, CSS, JavaScript, React, Bootstrap).',
-  },
-  {
-    q: 'Do you only work in healthcare?',
-    a: "Healthcare is my main differentiator, but I'm open to any domain where I can build reliable backend systems and full‑stack applications (SaaS, fintech, internal tools, etc.).",
+    a: "Backend: Java (Spring Boot, Hibernate), Python (Django, Flask). Frontend: React, Next.js, HTML, CSS, JavaScript, Bootstrap. Mobile: Flutter & Dart. Databases: MySQL, PostgreSQL, SQL Server, Oracle, MongoDB. Tools: Git, REST APIs.",
   },
   {
     q: 'Are you available for freelance or contract work?',
-    a: 'Yes. I take on freelance and contract projects in parallel with my job search. See the "Freelance & Contract Work" section for details.',
+    a: "Yes — I take on freelance, contract, part-time, and long-term projects. I offer project-based (fixed price), hourly/weekly, and ongoing collaboration models. Reach me at ATTAR.AYOUB@outlook.com or +212 620 834 063.",
+  },
+  {
+    q: 'Can you build a website for my business?',
+    a: "Absolutely. I build business websites, landing pages, company websites, portfolio sites, and service websites — fully responsive, with contact forms, integrations, and deployment included.",
+  },
+  {
+    q: 'Can you build an e-commerce store?',
+    a: "Yes. I develop complete e-commerce platforms with product management, shopping cart, checkout, payment integration, customer accounts, order management, inventory, and admin dashboard.",
+  },
+  {
+    q: 'What domains do you work in?',
+    a: "I work across all domains — startups, SMEs, e-commerce, SaaS, fintech, internal tools, and more. I also have professional background in healthcare IT and hospital automation, which is part of my work experience.",
+  },
+  {
+    q: 'How do we start a project?',
+    a: "Send me a short description of your project or needs, your preferred tech stack (if any), and your expected timeline and budget. I'll get back to you with my understanding of your needs, a proposed approach, and an estimate.",
   },
   {
     q: 'What is your education?',
-    a: 'I hold a Licence ILSI (Ingénierie Logicielle et Systèmes d\'Information), completed in December 2025.',
+    a: "I'm completing a Licence in Software Engineering & Information Systems (ILSI) at Université Spécialisée, Morocco (2025–present). I also hold a Specialized Technician Diploma in Software Development from ISTA NTIC (2018–2020) and 8 international certifications.",
   },
   {
     q: 'What languages do you speak?',
-    a: 'Arabic (native), English (B2), and French (B2).',
+    a: 'Arabic (native), English (B2 Upper-Intermediate), and French (A2 Basic). I can work with international clients in English.',
   },
   {
-    q: 'Where are you based, and are you open to relocation?',
-    a: "I'm based in Casablanca, Morocco. I'm open to remote roles globally and to relocation, particularly in the EU and GCC.",
+    q: 'Where are you based, and are you open to remote work?',
+    a: "Based in Casablanca, Morocco (UTC+1). I'm fully available for remote work and flexible to overlap with EU, GCC, and partial US hours. Open to relocation for the right opportunity.",
+  },
+  {
+    q: 'How do I contact you?',
+    a: "📧 ATTAR.AYOUB@outlook.com\n📱 +212 620 834 063 (WhatsApp)\n💼 linkedin.com/in/itsayoubattar\n🐙 github.com/ATTARAYOUB",
   },
 ]
 
-function ChatPair({ pair, index }) {
-  const [open, setOpen] = useState(index < 2)
-
+function ChatPair({ pair }) {
   return (
     <div className="space-y-2 mb-4">
-      {/* Question bubble (right side) */}
       <div className="flex items-end justify-end gap-2">
         <div className="chat-bubble-q">
           <div className="flex items-center gap-2 mb-1">
@@ -50,11 +63,10 @@ function ChatPair({ pair, index }) {
         </div>
       </div>
 
-      {/* Answer bubble (left side) */}
       <div className="flex items-end gap-2">
         <div
           className="w-7 h-7 rounded-full flex items-center justify-center flex-shrink-0"
-          style={{ background: 'linear-gradient(135deg, #2563EB, #06B6D4)' }}
+          style={{ background: 'linear-gradient(135deg,#2563EB,#06B6D4)' }}
         >
           <span className="text-white text-[0.6rem] font-bold">AA</span>
         </div>
@@ -63,15 +75,14 @@ function ChatPair({ pair, index }) {
             <span className="text-[0.65rem] text-[#2563EB] font-semibold">Ayoub</span>
             <span className="text-[0.65rem] text-[#94A3B8]">answered</span>
           </div>
-          <p>{pair.a}</p>
+          <p className="whitespace-pre-line">{pair.a}</p>
         </div>
       </div>
     </div>
   )
 }
 
-/* Accordion fallback for extra Q&A items on mobile */
-function AccordionItem({ pair, index }) {
+function AccordionItem({ pair }) {
   const [open, setOpen] = useState(false)
   return (
     <div className="border border-[#E2E8F0] rounded-xl overflow-hidden mb-3">
@@ -86,7 +97,7 @@ function AccordionItem({ pair, index }) {
       </button>
       {open && (
         <div className="px-5 py-4 bg-[#F8FAFC] border-t border-[#E2E8F0]">
-          <p className="text-[#334155] text-sm leading-relaxed">{pair.a}</p>
+          <p className="text-[#334155] text-sm leading-relaxed whitespace-pre-line">{pair.a}</p>
         </div>
       )}
     </div>
@@ -98,28 +109,26 @@ export default function FAQ() {
     <section id="faq" className="section-padding section-alt">
       <div className="section-container">
 
-        {/* Header */}
         <div className="mb-12">
           <p className="section-label">
-            <FiMessageCircle size={14} /> FAQ & Quick Answers
+            <FiMessageCircle size={14} /> FAQ
           </p>
           <h2 className="section-title">Common Questions</h2>
           <div className="accent-bar" />
           <p className="section-subtitle">
-            Common questions about my background, availability, and how I work.
+            Answers to the most common questions about services, working process, availability, and how to get started.
           </p>
         </div>
 
         <div className="grid lg:grid-cols-2 gap-10 items-start">
 
-          {/* Chat-style bubbles (desktop) */}
+          {/* Chat bubbles — desktop */}
           <div className="hidden lg:block">
             <div className="bg-white rounded-2xl border border-[#E2E8F0] overflow-hidden shadow-sm">
-              {/* Chat header */}
               <div className="flex items-center gap-3 px-5 py-4 border-b border-[#E2E8F0] bg-[#F8FAFC]">
                 <div
                   className="w-9 h-9 rounded-full flex items-center justify-center"
-                  style={{ background: 'linear-gradient(135deg, #2563EB, #06B6D4)' }}
+                  style={{ background: 'linear-gradient(135deg,#2563EB,#06B6D4)' }}
                 >
                   <span className="text-white text-xs font-bold">AA</span>
                 </div>
@@ -127,27 +136,25 @@ export default function FAQ() {
                   <p className="font-semibold text-[#0F172A] text-sm">Ayoub Attar</p>
                   <p className="text-[#10B981] text-xs flex items-center gap-1.5">
                     <span className="w-1.5 h-1.5 rounded-full bg-[#10B981] inline-block" />
-                    Available for opportunities
+                    Available for new projects
                   </p>
                 </div>
               </div>
-
-              {/* Scrollable chat */}
-              <div className="p-5 max-h-[500px] overflow-y-auto space-y-1">
+              <div className="p-5 max-h-[520px] overflow-y-auto">
                 {QA.map((pair, i) => (
-                  <ChatPair key={i} pair={pair} index={i} />
+                  <ChatPair key={i} pair={pair} />
                 ))}
               </div>
             </div>
           </div>
 
-          {/* Accordion (always visible, primary on mobile) */}
+          {/* Accordion — always visible */}
           <div>
             <p className="text-xs font-semibold uppercase tracking-widest text-[#64748B] mb-4">
-              Quick Reference
+              Quick Answers
             </p>
             {QA.map((pair, i) => (
-              <AccordionItem key={i} pair={pair} index={i} />
+              <AccordionItem key={i} pair={pair} />
             ))}
           </div>
         </div>

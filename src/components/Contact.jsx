@@ -57,7 +57,7 @@ const CONTACT_ITEMS = [
 ]
 
 export default function Contact() {
-  const [form,   setForm]   = useState({ name: '', email: '', subject: '', message: '' })
+  const [form,   setForm]   = useState({ name: '', email: '', company: '', projectType: '', subject: '', message: '' })
   const [status, setStatus] = useState(null)  // null | 'sending' | 'ok' | 'error'
 
   const handleChange = e =>
@@ -74,10 +74,12 @@ export default function Contact() {
           method:  'POST',
           headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
           body: JSON.stringify({
-            name:    form.name,
-            email:   form.email,
-            subject: form.subject || 'Portfolio Contact',
-            message: form.message,
+            name:        form.name,
+            email:       form.email,
+            company:     form.company,
+            projectType: form.projectType,
+            subject:     form.subject || form.projectType || 'Portfolio Contact',
+            message:     form.message,
           }),
         })
         if (res.ok) {
@@ -91,8 +93,8 @@ export default function Contact() {
       }
     } else {
       // Fallback: open mailto pre-filled
-      const body    = encodeURIComponent(`Name: ${form.name}\nEmail: ${form.email}\n\n${form.message}`)
-      const subject = encodeURIComponent(form.subject || 'Portfolio Contact')
+      const body    = encodeURIComponent(`Name: ${form.name}\nEmail: ${form.email}\nCompany: ${form.company}\nProject Type: ${form.projectType}\n\n${form.message}`)
+      const subject = encodeURIComponent(form.subject || form.projectType || 'Portfolio Contact')
       window.open(`mailto:${DEST_EMAIL}?subject=${subject}&body=${body}`)
       setStatus('ok')
       setForm({ name: '', email: '', subject: '', message: '' })
@@ -244,6 +246,46 @@ export default function Contact() {
                 </div>
               </div>
 
+              <div className="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label className="block text-xs font-semibold text-[#475569] mb-1.5">
+                    Company <span className="text-[#94A3B8] font-normal">(optional)</span>
+                  </label>
+                  <input
+                    type="text"
+                    name="company"
+                    value={form.company}
+                    onChange={handleChange}
+                    placeholder="Your company or startup"
+                    className="form-input"
+                  />
+                </div>
+                <div>
+                  <label className="block text-xs font-semibold text-[#475569] mb-1.5">
+                    Project Type
+                  </label>
+                  <select
+                    name="projectType"
+                    value={form.projectType}
+                    onChange={handleChange}
+                    className="form-input"
+                  >
+                    <option value="">Select a service…</option>
+                    <option value="Full-Stack Web Application">Full-Stack Web Application</option>
+                    <option value="Website Creation">Website Creation</option>
+                    <option value="E-Commerce">E-Commerce</option>
+                    <option value="UI & Frontend Development">UI &amp; Frontend Development</option>
+                    <option value="Business Automation / Internal Tool">Business Automation / Internal Tool</option>
+                    <option value="API & Integration">API &amp; Integration</option>
+                    <option value="Mobile App (Flutter)">Mobile App (Flutter)</option>
+                    <option value="Database Development">Database Development</option>
+                    <option value="Social Media Management">Social Media Management</option>
+                    <option value="Maintenance & Optimization">Maintenance &amp; Optimization</option>
+                    <option value="Other">Other</option>
+                  </select>
+                </div>
+              </div>
+
               <div>
                 <label className="block text-xs font-semibold text-[#475569] mb-1.5">Subject</label>
                 <input
@@ -251,7 +293,7 @@ export default function Contact() {
                   name="subject"
                   value={form.subject}
                   onChange={handleChange}
-                  placeholder="Job opportunity / Project inquiry / …"
+                  placeholder="Brief project title or inquiry subject"
                   className="form-input"
                 />
               </div>

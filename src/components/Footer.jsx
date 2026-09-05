@@ -2,29 +2,27 @@ import React from 'react'
 import { FiLinkedin, FiGithub, FiMail, FiCode } from 'react-icons/fi'
 
 const NAV_LINKS = [
-  { label: 'Home',          href: '#home' },
-  { label: 'About',         href: '#about' },
-  { label: 'Experience',    href: '#experience' },
-  { label: 'Skills',        href: '#skills' },
-  { label: 'Healthcare',    href: '#healthcare' },
-  { label: 'Projects',      href: '#projects' },
-  { label: 'Freelance',     href: '#freelance' },
-  { label: 'Certifications',href: '#certifications' },
-  { label: 'FAQ',           href: '#faq' },
-  { label: 'Contact',       href: '#contact' },
+  { label: 'Home',           href: '#home' },
+  { label: 'About',          href: '#about' },
+  { label: 'Services',       href: '#services' },
+  { label: 'Projects',       href: '#projects' },
+  { label: 'Experience',     href: '#experience' },
+  { label: 'Skills',         href: '#skills' },
+  { label: 'Certifications', href: '#certifications' },
+  { label: 'FAQ',            href: '#faq' },
+  { label: 'Contact',        href: '#contact' },
 ]
 
 const SOCIAL = [
   { icon: <FiLinkedin size={18} />, href: 'https://linkedin.com/in/itsayoubattar', label: 'LinkedIn' },
-  { icon: <FiGithub size={18} />,   href: 'https://github.com/ATTARAYOUB',        label: 'GitHub'   },
-  { icon: <FiMail size={18} />,     href: 'mailto:ATTAR.AYOUB@outlook.com',        label: 'Email'    },
+  { icon: <FiGithub size={18} />,   href: 'https://github.com/ATTARAYOUB',         label: 'GitHub'   },
+  { icon: <FiMail size={18} />,     href: 'mailto:ATTAR.AYOUB@outlook.com',         label: 'Email'    },
 ]
 
 export default function Footer() {
   const scrollTo = (e, href) => {
     e.preventDefault()
-    const id = href.replace('#', '')
-    const el = document.getElementById(id)
+    const el = document.getElementById(href.replace('#', ''))
     if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' })
   }
 
@@ -32,7 +30,6 @@ export default function Footer() {
     <footer className="bg-[#0F172A] text-white">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
 
-        {/* Top row */}
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-10 mb-10">
 
           {/* Brand */}
@@ -41,15 +38,15 @@ export default function Footer() {
               <div className="w-8 h-8 rounded-lg bg-[#2563EB] flex items-center justify-center">
                 <FiCode size={15} />
               </div>
-              <span className="font-poppins font-bold text-[0.95rem]">
+              <span className="font-bold text-[0.95rem]" style={{ fontFamily: 'Poppins, sans-serif' }}>
                 Ayoub<span className="text-[#2563EB]">.</span>
               </span>
             </div>
             <p className="text-[#94A3B8] text-sm leading-relaxed max-w-xs">
-              Full‑Stack Engineer specializing in hospital pharmacy automation and healthcare IT.
+              Full-Stack Developer building modern websites, web applications, APIs,
+              e-commerce platforms, and custom digital solutions.
               Based in Casablanca, Morocco.
             </p>
-            {/* Social */}
             <div className="flex gap-3 mt-4">
               {SOCIAL.map(s => (
                 <a
@@ -93,29 +90,29 @@ export default function Footer() {
             </p>
             <ul className="space-y-2 list-none m-0 p-0">
               <li>
-                <a
-                  href="mailto:ATTAR.AYOUB@outlook.com"
-                  className="text-[#94A3B8] text-sm hover:text-[#60A5FA] transition-colors no-underline"
-                >
+                <a href="mailto:ATTAR.AYOUB@outlook.com"
+                  className="text-[#94A3B8] text-sm hover:text-[#60A5FA] transition-colors no-underline">
                   ATTAR.AYOUB@outlook.com
                 </a>
               </li>
               <li>
-                <a
-                  href="tel:+212620834063"
-                  className="text-[#94A3B8] text-sm hover:text-[#60A5FA] transition-colors no-underline"
-                >
+                <a href="tel:+212620834063"
+                  className="text-[#94A3B8] text-sm hover:text-[#60A5FA] transition-colors no-underline">
                   +212 620 834 063
                 </a>
               </li>
               <li>
-                <a
-                  href="https://linkedin.com/in/itsayoubattar"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-[#94A3B8] text-sm hover:text-[#60A5FA] transition-colors no-underline"
-                >
+                <a href="https://linkedin.com/in/itsayoubattar"
+                  target="_blank" rel="noopener noreferrer"
+                  className="text-[#94A3B8] text-sm hover:text-[#60A5FA] transition-colors no-underline">
                   linkedin.com/in/itsayoubattar
+                </a>
+              </li>
+              <li>
+                <a href="https://wa.me/212620834063"
+                  target="_blank" rel="noopener noreferrer"
+                  className="text-[#94A3B8] text-sm hover:text-[#60A5FA] transition-colors no-underline">
+                  WhatsApp: +212 620 834 063
                 </a>
               </li>
               <li className="text-[#64748B] text-sm">
@@ -125,13 +122,13 @@ export default function Footer() {
           </div>
         </div>
 
-        {/* Divider */}
+        {/* Bottom bar */}
         <div className="border-t border-[#1E293B] pt-6 flex flex-col sm:flex-row items-center justify-between gap-3">
           <p className="text-[#475569] text-sm text-center">
             © 2025 Ayoub Attar – All rights reserved
           </p>
           <p className="text-[#334155] text-xs text-center">
-            Full‑Stack Engineer · Healthcare IT · Java · Python · Django · Spring Boot
+            Full-Stack Developer · Java · Spring Boot · Python · Django · React · Flutter
           </p>
         </div>
       </div>
