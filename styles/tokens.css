@@ -1,0 +1,66 @@
+/* Design Tokens */
+:root {
+  /* Backgrounds */
+  --bg-canvas: #07090F;
+  --bg-surface: #0E1320;
+  --bg-elevated: #151D30;
+
+  /* Text */
+  --text-primary: #F8FAFC;
+  --text-secondary: #94A3B8;
+  --text-muted: #64748B;
+
+  /* Accents */
+  --accent-primary: #38BDF8;
+  --accent-secondary: #8B5CF6;
+  --accent-warm: #F59E0B;
+
+  /* Borders */
+  --border-subtle: rgba(148, 163, 184, 0.16);
+  --border-highlight: rgba(56, 189, 248, 0.45);
+
+  /* Glows */
+  --glow-primary: rgba(56, 189, 248, 0.28);
+  --glow-violet: rgba(139, 92, 246, 0.25);
+
+  /* Gradients */
+  --grad-brand: linear-gradient(135deg, #38BDF8 0%, #8B5CF6 100%);
+  --grad-surface: linear-gradient(180deg, rgba(21, 29, 48, 0.88) 0%, rgba(14, 19, 32, 0.96) 100%);
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+
+  /* Fonts */
+  --font-sans: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
+  --font-ar: 'Cairo', 'Tajawal', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+}
+/* Typography scale */
+
+h1.hero-title {
+  font-size: clamp(2.25rem, 4.5vw, 3.75rem);
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+}
+
+h2.section-title {
+  font-size: clamp(1.6rem, 3vw, 2.35rem);
+  line-height: 1.2;
+}
+
+body, p, li {
+  font-size: clamp(1rem, 0.9vw, 1.125rem);
+  line-height: 1.65;
+  max-width: 65ch;
+  margin: 0 auto;
+}
+
+body {
+  background: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  scroll-behavior: smooth;
+}
