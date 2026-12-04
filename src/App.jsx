@@ -1,40 +1,37 @@
 import React from 'react'
-import Navbar from './components/Navbar'
-import Hero from './components/Hero'
-import About from './components/About'
-import Services from './components/Services'
-import WhyMe from './components/WhyMe'
-import HowIWork from './components/HowIWork'
-import Projects from './components/Projects'
-import Experience from './components/Experience'
-import Skills from './components/Skills'
-import HealthcareTech from './components/HealthcareTech'
-import Certifications from './components/Certifications'
-import FAQ from './components/FAQ'
-import Contact from './components/Contact'
-import Footer from './components/Footer'
-import Chatbot from './components/Chatbot'
+import { BrowserRouter, Routes, Route } from 'react-router-dom'
+import { LangProvider } from './i18n'
+import Layout from './components/Layout'
+import Home from './pages/Home'
+import About from './pages/About'
+import Skills from './pages/Skills'
+import Projects from './pages/Projects'
+import ProjectDetail from './pages/ProjectDetail'
+import Experience from './pages/Experience'
+import Education from './pages/Education'
+import Achievements from './pages/Achievements'
+import Contact from './pages/Contact'
+import NotFound from './pages/NotFound'
 
 export default function App() {
   return (
-    <div className="relative bg-[#F8FAFC] text-[#1E293B] overflow-x-hidden">
-      <Navbar />
-      <main>
-        <Hero />
-        <About />
-        <Services />
-        <WhyMe />
-        <HowIWork />
-        <Projects />
-        <Experience />
-        <Skills />
-        <HealthcareTech />
-        <Certifications />
-        <FAQ />
-        <Contact />
-      </main>
-      <Footer />
-      <Chatbot />
-    </div>
+    <LangProvider>
+      <BrowserRouter>
+        <Layout>
+          <Routes>
+            <Route path="/" element={<Home />} />
+            <Route path="/about" element={<About />} />
+            <Route path="/skills" element={<Skills />} />
+            <Route path="/projects" element={<Projects />} />
+            <Route path="/projects/:slug" element={<ProjectDetail />} />
+            <Route path="/experience" element={<Experience />} />
+            <Route path="/education" element={<Education />} />
+            <Route path="/achievements" element={<Achievements />} />
+            <Route path="/contact" element={<Contact />} />
+            <Route path="*" element={<NotFound />} />
+          </Routes>
+        </Layout>
+      </BrowserRouter>
+    </LangProvider>
   )
 }
