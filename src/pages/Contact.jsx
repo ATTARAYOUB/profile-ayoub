@@ -1,2 +1,26 @@
+
+import { Breadcrumb } from '../components/GameUI'
+
 import React from 'react'
-export default function Contact(){ return <div><h1 className="text-3xl font-bold mb-4">Let's Build Something Impactful</h1><p className="text-[#AAB5D1]">ATTAR.AYOUB@outlook.com</p><p className="text-[#AAB5D1]">github.com/ATTARAYOUB · linkedin.com/in/itsayoubattar</p></div> }
+import { useLang } from '../i18n'
+import Container from '../components/Container'
+import SectionHeader from '../components/SectionHeader'
+
+export default function Contact() {
+  const { lang } = useLang()
+  const L = (en, ar) => (lang === 'ar' ? ar : en)
+  return (
+    <Container>
+      <Breadcrumb items={[{ to: '/', label: L('Home', 'الرئيسية') }, { to: '#', label: L('Contact', 'تواصل') }]} />
+      <SectionHeader label={L('Contact', 'تواصل')} title={L("Let's Build Something Impactful", 'لنُنشئ شيئًا مؤثراً معًا')} />
+      <div className="max-w-[65ch] mx-auto space-y-3 text-center">
+        <p className="text-text-secondary">ATTAR.AYOUB@outlook.com</p>
+        <p className="text-text-secondary">github.com/ATTARAYOUB · linkedin.com/in/itsayoubattar</p>
+        <div className="flex flex-wrap gap-3 justify-center mt-6">
+          <a href="mailto:ATTAR.AYOUB@outlook.com" className="px-5 py-3 rounded-md bg-grad-brand text-canvas font-semibold text-sm">Email Me</a>
+          <a href="https://linkedin.com/in/itsayoubattar" target="_blank" rel="noopener" className="px-5 py-3 rounded-md border border-border-subtle text-text-primary font-semibold text-sm hover:border-border-highlight">LinkedIn</a>
+        </div>
+      </div>
+    </Container>
+  )
+}

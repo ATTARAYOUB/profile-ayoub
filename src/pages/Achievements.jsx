@@ -1,2 +1,23 @@
+
+import { Breadcrumb } from '../components/GameUI'
+
 import React from 'react'
-export default function Achievements(){ return <div><h1 className="text-3xl font-bold mb-4">Achievements</h1><p className="text-[#AAB5D1]">Verified professional and technical achievements.</p></div> }
+import { useLang } from '../i18n'
+import Container from '../components/Container'
+import SectionHeader from '../components/SectionHeader'
+
+export default function Achievements() {
+  const { lang } = useLang()
+  const L = (en, ar) => (lang === 'ar' ? ar : en)
+  return (
+    <Container>
+      <Breadcrumb items={[{ to: '/', label: L('Home', 'الرئيسية') }, { to: '#', label: L('Achievements', 'الإنجازات') }]} />
+      <SectionHeader label={L('Achievements', 'الإنجازات')} title={L('Achievements', 'الإنجازات')} />
+      <div className="max-w-[65ch] mx-auto">
+        <p className="text-text-secondary leading-relaxed">
+          {L('Verified professional and technical achievements.', 'الإنجازات المهنية والتقنية الموثقة.')}
+        </p>
+      </div>
+    </Container>
+  )
+}

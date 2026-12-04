@@ -13,11 +13,25 @@ export default {
         offwhite:{ DEFAULT: '#F8FAFC', 100: '#F1F5F9', 200: '#E2E8F0' },
         slate:   { DEFAULT: '#1E293B', 500: '#64748B', 400: '#94A3B8', 300: '#CBD5E1' },
         emerald: { DEFAULT: '#10B981', light: '#34D399', dark: '#059669' },
+        /* New design tokens */
+        canvas:  '#07090F',
+        surface: '#0E1320',
+        elevated:'#151D30',
+        'text-primary': '#F8FAFC',
+        'text-secondary': '#94A3B8',
+        'text-muted': '#64748B',
+        accent: {
+          primary: '#38BDF8',
+          secondary: '#8B5CF6',
+          warm: '#F59E0B',
+        },
       },
       fontFamily: {
         inter:   ['Inter', 'sans-serif'],
         poppins: ['Poppins', 'sans-serif'],
-        sans:    ['Inter', 'sans-serif'],
+        sans:    ['Plus Jakarta Sans', 'Inter', 'system-ui', 'sans-serif'],
+        mono:    ['JetBrains Mono', 'ui-monospace', 'monospace'],
+        ar:      ['Cairo', 'Tajawal', 'system-ui', 'sans-serif'],
       },
       animation: {
         float:        'float 6s ease-in-out infinite',
