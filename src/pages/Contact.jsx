@@ -1,0 +1,2 @@
+import React from 'react'
+export default function Contact(){ return <div><h1 className="text-3xl font-bold mb-4">Let's Build Something Impactful</h1><p className="text-[#AAB5D1]">ATTAR.AYOUB@outlook.com</p><p className="text-[#AAB5D1]">github.com/ATTARAYOUB · linkedin.com/in/itsayoubattar</p></div> }

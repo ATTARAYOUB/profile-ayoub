@@ -1,0 +1,2 @@
+import React from 'react'
+export default function Education(){ return <div><h1 className="text-3xl font-bold mb-4">Education & Learning</h1><p className="text-[#AAB5D1]">Licence in Software Engineering and Information Systems — ENSA Kénitra (2026).</p><p className="text-[#AAB5D1] mt-2">Arabic: Native · French: TCF TP — B1 · English: Intermediate</p></div> }

@@ -3,9 +3,11 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "Ayoub Attar — Full-Stack Developer portfolio (static HTML/CSS/JS site)",
+  "description": "Ayoub Attar — immersive RPG-inspired portfolio (React + Vite)",
   "scripts": {
-    "build": "echo 'Static site — no build step required; deploy the / folder to Cloudflare Pages.'",
-    "start": "echo 'Serve the project root with any static host (Cloudflare Pages, Netlify, etc.).'"
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint src --ext .jsx,.js"
   }
 }

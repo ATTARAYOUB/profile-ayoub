@@ -1,0 +1,3 @@
+import React from 'react'
+import { Link } from 'react-router-dom'
+export default function Projects(){ return <div><h1 className="text-3xl font-bold mb-4">Mission Control — My Projects</h1><div className="grid md:grid-cols-2 gap-4"><Link to="/projects/hl7-inspector" className="p-4 bg-[#151B38] rounded border border-white/10">HL7 Inspector</Link><Link to="/projects/infoprolearning" className="p-4 bg-[#151B38] rounded border border-white/10">InfoProLearning</Link></div></div> }

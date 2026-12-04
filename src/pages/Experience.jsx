@@ -1,0 +1,2 @@
+import React from 'react'
+export default function Experience(){ return <div><h1 className="text-3xl font-bold mb-4">Professional Experience</h1><p className="text-[#AAB5D1]">5+ years in IT and healthcare technology. MHS. BD Rowa VMAX 160, Pyxis MedStation.</p></div> }

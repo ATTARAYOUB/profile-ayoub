@@ -1,0 +1,2 @@
+import React from 'react'
+export default function About(){ return <div><h1 className="text-3xl font-bold mb-4">About My Journey</h1><p className="text-[#AAB5D1]">Software engineer with background in IT and healthcare technology.</p></div> }
