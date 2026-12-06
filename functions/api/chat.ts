@@ -1,10 +1,9 @@
-import { chatbotKnowledge } from "../../src/data/chatbotKnowledge";
+import { knowledgeChunks } from "../../src/data/chatbotKnowledge";
 import {
-  buildKnowledgeContext,
-  dedupeSources,
-  isOutOfScope,
+  buildContext,
   retrieveKnowledge,
   type ChatSource,
+  uniqueSources,
 } from "../../src/lib/chatbotRetrieval";
 
 type Env = {
@@ -136,7 +135,7 @@ function systemPrompt(context: string): string {
 }
 
 function knowledgeBaseAnswer(query: string, notice: string) {
-  const chunks = retrieveKnowledge(query, 3);
+  const { chunks } = retrieveKnowledge(query, 3);
   if (chunks.length === 0) {
     return {
       reply: FALLBACK,
@@ -147,14 +146,14 @@ function knowledgeBaseAnswer(query: string, notice: string) {
   }
   return {
     reply: chunks[0].summary,
-    sources: dedupeSources(chunks),
+    sources: uniqueSources(chunks),
     mode: "knowledge-base",
     notice,
   };
 }
 
 function allContactSources(): ChatSource[] {
-  return dedupeSources(chatbotKnowledge, 4);
+  return uniqueSources(knowledgeChunks);
 }
 
 async function handlePost(context: PagesContext): Promise<Response> {
@@ -204,7 +203,8 @@ async function handlePost(context: PagesContext): Promise<Response> {
   const lastUserMessage = [...messages].reverse().find((message) => message.role === "user");
   if (!lastUserMessage) return jsonResponse({ error: "invalid_messages" }, 400);
 
-  if (isOutOfScope(lastUserMessage.content)) {
+  const retrieval = retrieveKnowledge(lastUserMessage.content, 5);
+  if (retrieval.isOutOfScope) {
     return jsonResponse({
       reply: FALLBACK,
       sources: [{ title: "Contact section", href: "/#contact" }],
@@ -213,7 +213,7 @@ async function handlePost(context: PagesContext): Promise<Response> {
     });
   }
 
-  const chunks = retrieveKnowledge(lastUserMessage.content, 5);
+  const chunks = retrieval.chunks;
   if (chunks.length === 0) {
     return jsonResponse({
       reply: FALLBACK,
@@ -223,13 +223,14 @@ async function handlePost(context: PagesContext): Promise<Response> {
     });
   }
 
-  const sources = dedupeSources(chunks);
-  const knowledgeContext = buildKnowledgeContext(chunks);
+  const sources = uniqueSources(chunks);
+  const knowledgeContext = buildContext(chunks);
 
   if (!env.OPENAI_API_KEY) {
+    const kbAnswer = knowledgeBaseAnswer(lastUserMessage.content, "The live AI service is not configured, so this answer comes from Ayoub's verified portfolio knowledge base.");
     return jsonResponse({
-      ...knowledgeBaseAnswer(lastUserMessage.content, "The live AI service is not configured, so this answer comes from Ayoub's verified portfolio knowledge base."),
-      sources: sources.length > 0 ? sources : allContactSources(),
+      ...kbAnswer,
+      sources: kbAnswer.sources.length > 0 ? kbAnswer.sources : allContactSources(),
     });
   }
 

@@ -1,4 +1,4 @@
-﻿import { knowledgeChunks, suggestedQuestions, type ChatSource, type KnowledgeChunk } from "../data/chatbotKnowledge";
+import { knowledgeChunks, suggestedQuestions, type ChatSource, type KnowledgeChunk } from "../data/chatbotKnowledge";
 import { profile } from "../data/profile";
 
 export type { ChatSource } from "../data/chatbotKnowledge";
@@ -169,7 +169,7 @@ export function buildContext(chunks: KnowledgeChunk[]): string {
   return parts.join("\n\n");
 }
 
-function uniqueSources(chunks: KnowledgeChunk[]): ChatSource[] {
+export function uniqueSources(chunks: KnowledgeChunk[]): ChatSource[] {
   const seen = new Set<string>();
   const sources: ChatSource[] = [];
   for (const chunk of chunks) {
@@ -206,14 +206,14 @@ const FALLBACK_COPY: Record<SupportedLang, { outOfScope: string; missing: string
     prefix: "Based on Ayoub's verified portfolio:",
   },
   fr: {
-    outOfScope: "Je peux uniquement répondre aux questions sur le portfolio d'Ayoub Attar : expérience, projets, compétences, certifications, missions et contact.",
-    missing: "Je n'ai pas ce détail dans les informations vérifiées du portfolio d'Ayoub. Vous pouvez demander son expérience, ses projets, ses compétences, ses certifications, ses missions ou ses coordonnées.",
-    prefix: "D'après le portfolio vérifié d'Ayoub :",
+    outOfScope: "Je peux uniquement r�pondre aux questions sur le portfolio d'Ayoub Attar : exp�rience, projets, comp�tences, certifications, missions et contact.",
+    missing: "Je n'ai pas ce d�tail dans les informations v�rifi�es du portfolio d'Ayoub. Vous pouvez demander son exp�rience, ses projets, ses comp�tences, ses certifications, ses missions ou ses coordonn�es.",
+    prefix: "D'apr�s le portfolio v�rifi� d'Ayoub :",
   },
   ar: {
-    outOfScope: "يمكنني فقط الإجابة عن أسئلة حول ملف أيوب عطار: الخبرة، المشاريع، المهارات، الشهادات، المهام، ووسائل التواصل.",
-    missing: "لا تتوفر لدي هذه المعلومة في بيانات ملف أيوب الموثقة. يمكنك السؤال عن الخبرة أو المشاريع أو المهارات أو الشهادات أو المهام أو التواصل.",
-    prefix: "بناءً على المعطيات الموثقة في ملف أيوب:",
+    outOfScope: "?????? ??? ??????? ?? ????? ??? ??? ???? ????: ??????? ????????? ????????? ????????? ??????? ?????? ???????.",
+    missing: "?? ????? ??? ??? ???????? ?? ?????? ??? ???? ???????. ????? ?????? ?? ?????? ?? ???????? ?? ???????? ?? ???????? ?? ?????? ?? ???????.",
+    prefix: "????? ??? ???????? ??????? ?? ??? ????:",
   },
 };
 
