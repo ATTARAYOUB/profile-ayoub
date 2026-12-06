@@ -1,0 +1,115 @@
+{
+  "source": "https://api.github.com/users/ATTARAYOUB/repos?per_page=100&type=owner&sort=updated",
+  "username": "ATTARAYOUB",
+  "syncedAt": "2026-12-05",
+  "repos": [
+    {
+      "name": "arif-portfolio",
+      "fork": false,
+      "archived": false,
+      "description": "",
+      "language": "CSS",
+      "htmlUrl": "https://github.com/ATTARAYOUB/arif-portfolio",
+      "pushedAt": "2026-09-01T21:03:02Z"
+    },
+    {
+      "name": "ATTAR-AYOUB",
+      "fork": false,
+      "archived": false,
+      "description": "",
+      "language": "HTML",
+      "htmlUrl": "https://github.com/ATTARAYOUB/ATTAR-AYOUB",
+      "pushedAt": "2022-09-04T22:43:50Z"
+    },
+    {
+      "name": "Gestion_Etudiants",
+      "fork": false,
+      "archived": false,
+      "description": "Student Management Application (Tkinter & Python)",
+      "language": "Python",
+      "htmlUrl": "https://github.com/ATTARAYOUB/Gestion_Etudiants",
+      "pushedAt": "2026-04-08T22:09:09Z"
+    },
+    {
+      "name": "Gestion-Bancaire",
+      "fork": false,
+      "archived": false,
+      "description": "**Auteur : ATTAR AYOUB**  A comprehensive desktop banking management application for managing clients, accounts, and transactions, built with Java and MySQL.",
+      "language": null,
+      "htmlUrl": "https://github.com/ATTARAYOUB/Gestion-Bancaire",
+      "pushedAt": "2026-04-08T22:29:20Z"
+    },
+    {
+      "name": "hl7-inspector",
+      "fork": false,
+      "archived": false,
+      "description": "HL7 v2 inspector, validator, and converter with FastAPI",
+      "language": "CSS",
+      "htmlUrl": "https://github.com/ATTARAYOUB/hl7-inspector",
+      "pushedAt": "2026-10-05T02:16:23Z"
+    },
+    {
+      "name": "ManageStudent",
+      "fork": false,
+      "archived": false,
+      "description": "ManageStudent",
+      "language": "CSS",
+      "htmlUrl": "https://github.com/ATTARAYOUB/ManageStudent",
+      "pushedAt": "2026-06-11T19:34:39Z"
+    },
+    {
+      "name": "PassManager-",
+      "fork": false,
+      "archived": false,
+      "description": "A comprehensive, Django-based password management application that allows users to securely store, organize, and manage their passwords with enterprise-grade encryption.",
+      "language": null,
+      "htmlUrl": "https://github.com/ATTARAYOUB/PassManager-",
+      "pushedAt": "2026-04-08T22:40:09Z"
+    },
+    {
+      "name": "portfolio-oussama",
+      "fork": false,
+      "archived": false,
+      "description": "Your portfolio has been comprehensively enhanced with 12 major UX/UI improvements, accessibility features, and performance optimizations. The site is now production-ready and optimized for both desktop and mobile users.",
+      "language": "HTML",
+      "htmlUrl": "https://github.com/ATTARAYOUB/portfolio-oussama",
+      "pushedAt": "2026-05-18T02:10:37Z"
+    },
+    {
+      "name": "PostWall",
+      "fork": false,
+      "archived": false,
+      "description": "ATTAR_AYOUB_PostWall - ILSI 2026",
+      "language": "CSS",
+      "htmlUrl": "https://github.com/ATTARAYOUB/PostWall",
+      "pushedAt": "2026-03-30T20:00:01Z"
+    },
+    {
+      "name": "profile-ayoub",
+      "fork": false,
+      "archived": false,
+      "description": "Premium portfolio website for **Attar Ayoub**, Healthcare Tech Expert & Full Stack Developer.",
+      "language": "JavaScript",
+      "htmlUrl": "https://github.com/ATTARAYOUB/profile-ayoub",
+      "pushedAt": "2026-12-04T23:52:31Z"
+    },
+    {
+      "name": "register",
+      "fork": true,
+      "archived": false,
+      "description": "Grab your own sweet-looking '.is-a.dev' subdomain.",
+      "language": "JavaScript",
+      "htmlUrl": "https://github.com/ATTARAYOUB/register",
+      "pushedAt": "2026-04-10T22:38:20Z"
+    },
+    {
+      "name": "TP09_InscriptionEtudiants",
+      "fork": false,
+      "archived": false,
+      "description": "TP09 - Application d'inscription des étudiants en Python avec Tkinter et SQLite.",
+      "language": null,
+      "htmlUrl": "https://github.com/ATTARAYOUB/TP09_InscriptionEtudiants",
+      "pushedAt": "2025-12-02T18:21:25Z"
+    }
+  ]
+}

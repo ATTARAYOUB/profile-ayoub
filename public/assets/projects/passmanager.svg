@@ -1,0 +1,65 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-label="PassManager project illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1222"/>
+      <stop offset="100%" stop-color="#121a2d"/>
+    </linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bg)"/>
+  <g opacity="0.25" stroke="#94A3B8" stroke-width="1">
+    <path d="M0 150h1200M0 300h1200M0 450h1200M0 600h1200M200 0v750M400 0v750M600 0v750M800 0v750M1000 0v750"/>
+  </g>
+  <circle cx="860" cy="200" r="220" fill="#3B82F6" opacity="0.12"/>
+  <circle cx="300" cy="560" r="260" fill="#22D3EE" opacity="0.10"/>
+  <!-- window -->
+  <rect x="170" y="110" rx="18" width="860" height="530" fill="#0f172a" stroke="rgba(255,255,255,0.12)"/>
+  <rect x="170" y="110" rx="18" width="860" height="54" fill="#111b31"/>
+  <circle cx="200" cy="137" r="7" fill="#ef4444"/><circle cx="222" cy="137" r="7" fill="#f59e0b"/><circle cx="244" cy="137" r="7" fill="#22c55e"/>
+  <text x="600" y="144" font-family="ui-monospace, SFMono-Regular, monospace" font-size="16" fill="#94A3B8" text-anchor="middle">passmanager / vault</text>
+  <!-- sidebar -->
+  <rect x="200" y="190" rx="12" width="210" height="420" fill="#0b1326" stroke="rgba(255,255,255,0.06)"/>
+  <text x="235" y="235" font-family="Inter, Arial, sans-serif" font-size="20" fill="#F8FAFC" font-weight="700">PassManager</text>
+  <rect x="225" y="270" rx="8" width="160" height="38" fill="rgba(59,130,246,0.18)"/>
+  <text x="245" y="295" font-family="Inter, Arial, sans-serif" font-size="14" fill="#93C5FD">Dashboard</text>
+  <text x="245" y="340" font-family="Inter, Arial, sans-serif" font-size="14" fill="#94A3B8">Passwords</text>
+  <text x="245" y="380" font-family="Inter, Arial, sans-serif" font-size="14" fill="#94A3B8">Categories</text>
+  <text x="245" y="420" font-family="Inter, Arial, sans-serif" font-size="14" fill="#94A3B8">Generator</text>
+  <text x="245" y="460" font-family="Inter, Arial, sans-serif" font-size="14" fill="#94A3B8">Settings</text>
+  <!-- content cards -->
+  <text x="450" y="235" font-family="Space Grotesk, Arial, sans-serif" font-size="34" fill="#F8FAFC" font-weight="700">Your vault, secured.</text>
+  <text x="450" y="265" font-family="Inter, Arial, sans-serif" font-size="16" fill="#94A3B8">Encrypted credentials. Organized. Accessible.</text>
+  <rect x="450" y="295" rx="14" width="170" height="95" fill="#121c33" stroke="rgba(255,255,255,0.08)"/>
+  <text x="475" y="330" font-family="Inter, Arial, sans-serif" font-size="13" fill="#94A3B8">TOTAL PASSWORDS</text>
+  <text x="475" y="370" font-family="Space Grotesk, Arial, sans-serif" font-size="34" fill="#F8FAFC" font-weight="700">128</text>
+  <rect x="640" y="295" rx="14" width="170" height="95" fill="#121c33" stroke="rgba(255,255,255,0.08)"/>
+  <text x="665" y="330" font-family="Inter, Arial, sans-serif" font-size="13" fill="#94A3B8">CATEGORIES</text>
+  <text x="665" y="370" font-family="Space Grotesk, Arial, sans-serif" font-size="34" fill="#F8FAFC" font-weight="700">12</text>
+  <rect x="830" y="295" rx="14" width="170" height="95" fill="#121c33" stroke="rgba(255,255,255,0.08)"/>
+  <text x="855" y="330" font-family="Inter, Arial, sans-serif" font-size="13" fill="#94A3B8">ENCRYPTION</text>
+  <text x="855" y="368" font-family="Space Grotesk, Arial, sans-serif" font-size="28" fill="#22D3EE" font-weight="700">AES/Fernet</text>
+  <!-- list -->
+  <rect x="450" y="415" rx="14" width="550" height="195" fill="#121c33" stroke="rgba(255,255,255,0.08)"/>
+  <text x="480" y="450" font-family="Inter, Arial, sans-serif" font-size="14" fill="#94A3B8">NAME</text>
+  <text x="700" y="450" font-family="Inter, Arial, sans-serif" font-size="14" fill="#94A3B8">USERNAME</text>
+  <text x="900" y="450" font-family="Inter, Arial, sans-serif" font-size="14" fill="#94A3B8">STATUS</text>
+  <line x1="470" y1="465" x2="980" y2="465" stroke="rgba(255,255,255,0.08)"/>
+  <text x="480" y="498" font-family="Inter, Arial, sans-serif" font-size="15" fill="#E2E8F0">GitHub</text>
+  <text x="700" y="498" font-family="ui-monospace, monospace" font-size="14" fill="#94A3B8">ayoub@dev</text>
+  <circle cx="918" cy="493" r="5" fill="#22c55e"/><text x="930" y="498" font-family="Inter, Arial, sans-serif" font-size="13" fill="#86EFAC">Encrypted</text>
+  <text x="480" y="538" font-family="Inter, Arial, sans-serif" font-size="15" fill="#E2E8F0">LinkedIn</text>
+  <text x="700" y="538" font-family="ui-monospace, monospace" font-size="14" fill="#94A3B8">ayoub.attar</text>
+  <circle cx="918" cy="533" r="5" fill="#22c55e"/><text x="930" y="538" font-family="Inter, Arial, sans-serif" font-size="13" fill="#86EFAC">Encrypted</text>
+  <text x="480" y="578" font-family="Inter, Arial, sans-serif" font-size="15" fill="#E2E8F0">Mail</text>
+  <text x="700" y="578" font-family="ui-monospace, monospace" font-size="14" fill="#94A3B8">attar.ayoub</text>
+  <circle cx="918" cy="573" r="5" fill="#22c55e"/><text x="930" y="578" font-family="Inter, Arial, sans-serif" font-size="13" fill="#86EFAC">Encrypted</text>
+  <!-- lock icon -->
+  <g transform="translate(930 150)" filter="url(#glow)">
+    <circle cx="48" cy="48" r="48" fill="url(#acc)" opacity="0.18" stroke="url(#acc)"/>
+    <path d="M48 28a12 12 0 00-12 12v6h-4a4 4 0 00-4 4v20a4 4 0 004 4h32a4 4 0 004-4V50a4 4 0 00-4-4h-4v-6A12 12 0 0048 28zm-6 18v-6a6 6 0 1112 0v6H42zm6 10a4 4 0 110 8 4 4 0 010-8z" fill="#67E8F9"/>
+  </g>
+</svg>

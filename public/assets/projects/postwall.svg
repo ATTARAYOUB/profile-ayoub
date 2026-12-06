@@ -1,0 +1,70 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-label="PostWall project illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1020"/>
+      <stop offset="100%" stop-color="#141226"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bg)"/>
+  <g opacity="0.20" stroke="#94A3B8" stroke-width="1">
+    <path d="M0 150h1200M0 300h1200M0 450h1200M0 600h1200M200 0v750M400 0v750M600 0v750M800 0v750M1000 0v750"/>
+  </g>
+  <circle cx="900" cy="520" r="240" fill="#A855F7" opacity="0.10"/>
+  <circle cx="260" cy="220" r="220" fill="#22D3EE" opacity="0.10"/>
+  <rect x="120" y="90" rx="18" width="960" height="570" fill="#0f172a" stroke="rgba(255,255,255,0.12)"/>
+  <rect x="120" y="90" rx="18" width="960" height="54" fill="#111b31"/>
+  <circle cx="150" cy="117" r="7" fill="#ef4444"/><circle cx="172" cy="117" r="7" fill="#f59e0b"/><circle cx="194" cy="117" r="7" fill="#22c55e"/>
+  <text x="600" y="124" font-family="ui-monospace, monospace" font-size="16" fill="#94A3B8" text-anchor="middle">PostWall — collaborative idea board</text>
+  <text x="170" y="200" font-family="Space Grotesk, Arial" font-size="36" fill="#F8FAFC" font-weight="700">The wall of ideas.</text>
+  <text x="170" y="232" font-family="Inter, Arial" font-size="15" fill="#94A3B8">Post notes. React. Comment. Pin what matters.</text>
+  <!-- filters -->
+  <rect x="170" y="255" rx="18" width="70" height="32" fill="#F8FAFC"/><text x="205" y="276" font-family="Inter, Arial" font-size="13" fill="#0B1020" text-anchor="middle" font-weight="600">All</text>
+  <rect x="250" y="255" rx="18" width="70" height="32" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)"/><text x="285" y="276" font-family="Inter, Arial" font-size="13" fill="#CBD5E1" text-anchor="middle">Ideas</text>
+  <rect x="330" y="255" rx="18" width="60" height="32" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)"/><text x="360" y="276" font-family="Inter, Arial" font-size="13" fill="#CBD5E1" text-anchor="middle">Todo</text>
+  <rect x="400" y="255" rx="18" width="80" height="32" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)"/><text x="440" y="276" font-family="Inter, Arial" font-size="13" fill="#CBD5E1" text-anchor="middle">Important</text>
+  <!-- notes -->
+  <g transform="rotate(-2 300 420)">
+    <rect x="170" y="320" rx="6" width="240" height="220" fill="#FDE68A"/>
+    <rect x="170" y="320" rx="6" width="240" height="34" fill="#FCD34D"/>
+    <text x="190" y="374" font-family="Inter, Arial" font-size="18" fill="#78350F" font-weight="700">Ship portfolio v2</text>
+    <text x="190" y="402" font-family="Inter, Arial" font-size="14" fill="#92400E">Polish hero + add</text>
+    <text x="190" y="422" font-family="Inter, Arial" font-size="14" fill="#92400E">real projects.</text>
+    <text x="190" y="500" font-family="Inter, Arial" font-size="13" fill="#A16207">❤️ 12   💬 3   👁 48</text>
+    <text x="360" y="345" font-family="Inter, Arial" font-size="14" fill="#92400E">📌</text>
+  </g>
+  <g transform="rotate(2 560 420)">
+    <rect x="440" y="330" rx="6" width="240" height="210" fill="#BFDBFE"/>
+    <rect x="440" y="330" rx="6" width="240" height="34" fill="#93C5FD"/>
+    <text x="460" y="384" font-family="Inter, Arial" font-size="18" fill="#1E3A8A" font-weight="700">API idea</text>
+    <text x="460" y="412" font-family="Inter, Arial" font-size="14" fill="#1E40AF">Add rate limiting +</text>
+    <text x="460" y="432" font-family="Inter, Arial" font-size="14" fill="#1E40AF">better error states.</text>
+    <text x="460" y="505" font-family="Inter, Arial" font-size="13" fill="#1D4ED8">👍 7   💬 1   👁 22</text>
+  </g>
+  <g transform="rotate(-1 830 420)">
+    <rect x="710" y="315" rx="6" width="240" height="225" fill="#FBCFE8"/>
+    <rect x="710" y="315" rx="6" width="240" height="34" fill="#F9A8D4"/>
+    <text x="730" y="369" font-family="Inter, Arial" font-size="18" fill="#831843" font-weight="700">Bug: mobile nav</text>
+    <text x="730" y="397" font-family="Inter, Arial" font-size="14" fill="#9D174D">Close menu on</text>
+    <text x="730" y="417" font-family="Inter, Arial" font-size="14" fill="#9D174D">anchor click.</text>
+    <text x="730" y="505" font-family="Inter, Arial" font-size="13" fill="#BE185D">🔥 4   💬 5   👁 31</text>
+  </g>
+  <g transform="rotate(1.5 430 610)">
+    <rect x="300" y="560" rx="6" width="220" height="150" fill="#BBF7D0"/>
+    <rect x="300" y="560" rx="6" width="220" height="30" fill="#86EFAC"/>
+    <text x="320" y="610" font-family="Inter, Arial" font-size="17" fill="#14532D" font-weight="700">Deploy checklist</text>
+    <text x="320" y="636" font-family="Inter, Arial" font-size="13" fill="#166534">SEO + sitemap ok</text>
+    <text x="320" y="688" font-family="Inter, Arial" font-size="13" fill="#15803D">✅ 9   💬 0</text>
+  </g>
+  <g transform="rotate(-2 760 610)">
+    <rect x="640" y="565" rx="6" width="230" height="145" fill="#DDD6FE"/>
+    <rect x="640" y="565" rx="6" width="230" height="30" fill="#C4B5FD"/>
+    <text x="660" y="615" font-family="Inter, Arial" font-size="17" fill="#4C1D95" font-weight="700">Feature: dark mode</text>
+    <text x="660" y="640" font-family="Inter, Arial" font-size="13" fill="#5B21B6">Persist in localStorage</text>
+    <text x="660" y="688" font-family="Inter, Arial" font-size="13" fill="#6D28D9">😂 2   💬 2</text>
+  </g>
+  <!-- floating badge -->
+  <g transform="translate(940 168)">
+    <rect x="0" y="0" rx="10" width="170" height="36" fill="rgba(168,85,247,0.12)" stroke="rgba(168,85,247,0.35)"/>
+    <text x="85" y="23" font-family="ui-monospace, monospace" font-size="13" fill="#D8B4FE" text-anchor="middle">Node + Express + SQLite</text>
+  </g>
+</svg>

@@ -1,0 +1,27 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#080B12"/>
+      <stop offset="100%" stop-color="#111B30"/>
+    </linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <g opacity="0.18" stroke="#94A3B8" stroke-width="1">
+    <path d="M0 90h1200M0 180h1200M0 270h1200M0 360h1200M0 450h1200M0 540h1200M120 0v630M240 0v630M360 0v630M480 0v630M600 0v630M720 0v630M840 0v630M960 0v630M1080 0v630"/>
+  </g>
+  <circle cx="980" cy="160" r="220" fill="#3B82F6" opacity="0.13"/>
+  <circle cx="240" cy="500" r="260" fill="#22D3EE" opacity="0.10"/>
+  <text x="100" y="165" font-family="ui-monospace, monospace" font-size="24" fill="#67E8F9" letter-spacing="8">EAGLE1ST / PORTFOLIO</text>
+  <text x="100" y="290" font-family="Arial Black, Arial, sans-serif" font-size="112" fill="#F8FAFC" font-weight="700">AYOUB</text>
+  <text x="100" y="400" font-family="Arial Black, Arial, sans-serif" font-size="112" fill="#94A3B8" font-weight="700">ATTAR<tspan fill="#3B82F6">.</tspan></text>
+  <text x="100" y="470" font-family="Arial, sans-serif" font-size="32" fill="#CBD5E1">Healthcare Technology &amp; Software Developer</text>
+  <rect x="100" y="520" rx="6" width="340" height="52" fill="rgba(59,130,246,0.12)" stroke="rgba(59,130,246,0.35)"/>
+  <text x="270" y="554" font-family="ui-monospace, monospace" font-size="22" fill="#93C5FD" text-anchor="middle">profile-ayoub.pages.dev</text>
+  <circle cx="1020" cy="430" r="130" fill="none" stroke="url(#acc)" stroke-width="2" opacity="0.7"/>
+  <circle cx="1020" cy="430" r="90" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="1.5"/>
+  <text x="1020" y="448" font-family="Arial Black, Arial, sans-serif" font-size="72" fill="#F8FAFC" text-anchor="middle">A</text>
+</svg>
