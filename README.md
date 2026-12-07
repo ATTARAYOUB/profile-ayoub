@@ -1,221 +1,134 @@
-# Ayoub Attar — Portfolio
+# Ayoub Attar 
 
-Premium personal portfolio for **Ayoub Attar** (Eagle1st), built with React, TypeScript, Vite, Tailwind CSS, and Framer Motion.
-Live site: **https://profile-ayoub.pages.dev/**
+**Full-Stack Developer | Healthcare IT & Medical Technology**
 
-## Highlights
-
-- Distinctive dark editorial design (not a template)
-- Real content sourced from Ayoub's existing portfolio and public GitHub projects
-- Responsive, accessible, and performance-conscious
-- Animated UI with `prefers-reduced-motion` support
-- Project showcase with filters and detail modal
-- Contact form with validation, honeypot, and configurable endpoint
-- Grounded portfolio chatbot with optional server-side OpenAI Responses API
-- SEO-ready (meta tags, Open Graph, Twitter card, sitemap, robots)
+Casablanca, Morocco · Open to opportunities
 
-## Tech stack
+[Portfolio](https://profile-ayoub.pages.dev/) ·
+[LinkedIn](https://www.linkedin.com/in/itsayoubattar/) ·
+[GitHub](https://github.com/ATTARAYOUB) ·
+[Email](mailto:attar.ayoub@outlouk.com)
 
-- **React 18** + **TypeScript**
-- **Vite**
-- **Tailwind CSS**
-- **Framer Motion**
-- **Lucide React** icons
+## About
 
-## Getting started
+Healthcare technology specialist and software developer based in Casablanca, Morocco. I work at the intersection of clinical systems and practical engineering — maintaining and supporting hospital pharmacy automation and medical technology, while building reliable web, desktop, and backend applications.
 
-### Prerequisites
+My work spans hospital pharmacy automation (BD Rowa VMAX 160, Pyxis MedStation, Prolog conveyors), HL7/CCE integration, IT support and server administration, and full-stack software development (Python/Django, Java, Node.js, web and desktop applications). I care about clarity in code, reliability in delivery, and systems that people can actually depend on.
 
-- Node.js 18+ (Node 20 recommended)
-- npm
+## Technical Skills
 
-### Install
+Verified skill groups drawn from shipped work. No invented expertise.
 
-```bash
-npm install
-```
+### Programming Languages
 
-### Run locally
+`Python` `Java` `JavaScript`
 
-```bash
-npm run dev
-```
+### Frontend Development
 
-Then open the local URL printed by Vite (usually `http://localhost:5173`).
+`HTML5` `CSS3` `JavaScript` `Bootstrap` `Responsive Design` `Tkinter UI`
 
-### Type check
+### Backend Development
 
-```bash
-npm run typecheck
-```
+`Python` `Django` `Java` `Node.js` `Express` `REST APIs`
 
-### Lint
+### Databases
 
-```bash
-npm run lint
-```
+`MySQL` `SQLite` `Microsoft SQL Server` `SQL` `Database Design`
 
-### Production build
+### Healthcare IT
 
-```bash
-npm run build
-```
+`HL7 / CCE Integration` `IT Support` `Preventive Maintenance` `Field Service` `Configuration & Parameterization` `Calibration & Troubleshooting`
 
-### Preview production build
+### Medical Technology
 
-```bash
-npm run preview
-```
+`BD Rowa VMAX 160` `Pyxis MedStation 3500 / ES` `BD Pyxis MedStation` `EasyLoad` `Prolog & Conveyor Systems` `Automated Conveyor Systems` `Biomedical Equipment`
 
-## Project structure
+### Infrastructure & DevOps
 
-```text
-src/
-  components/
-    chatbot/       # ChatWidget, ChatWindow, ChatMessage, suggestions, typing
-    layout/        # Nav, Footer
-    ui/            # Reusable UI (Reveal, headings)
-  sections/        # Page sections (Hero, About, Skills, Projects, etc.)
-  data/            # Centralized typed content (profile, projects, experience...)
-  lib/             # Local chatbot retrieval and knowledge indexing
-  services/        # Chat request client with offline fallback
-  App.tsx
-  main.tsx
-  index.css
-functions/
-  api/chat.ts      # Cloudflare Pages Function (OpenAI + rate limiting)
-public/
-  assets/          # Project illustrations and legacy images
-  images/          # Authentic profile photo
-  favicon.svg
-  og-image.svg
-  robots.txt
-  sitemap.xml
-scripts/
-  sync-github.mjs  # Refreshes src/data/github-repos.json
-```
+`Server Administration` `System Troubleshooting` `Automation` `Networking Basics` `Technical Documentation` `Git` `GitHub` `Linux/Windows`
 
-## Updating content
+### Tools & Technologies
 
-Most personal content lives in `src/data/`:
+`VS Code` `npm` `Vite`
 
-- `src/data/profile.ts` — name, bio, contact, links, languages
-- `src/data/stats.ts` — centralized, derived profile statistics
-- `src/data/skills.ts` — skill groups
-- `src/data/projects.ts` — project case studies
-- `src/data/experience.ts` — work history
-- `src/data/education.ts` — education
-- `src/data/certifications.ts` — certifications, language credentials, and training
-- `src/data/github-repos.json` — verified public GitHub repository snapshot
-- `src/data/chatbotKnowledge.ts` — verified chatbot knowledge, section links, and suggested questions
+<p align="center">
+  <sub><em>All skills verified from shipped work — no fabricated statistics.</em></sub>
+</p>
 
-Update these files to change the site without touching component logic.
+## Featured Projects
 
-## Profile statistics
+A selection of verified projects from my public GitHub repositories. Project visuals are illustrative covers — see each repository for source code and implementation details.
 
-`src/data/stats.ts` is the single source for the four About-section statistics. It derives each value instead of hardcoding it:
+| Project | Category | Stack | Repo |
+|---------|----------|-------|------|
+| **HL7 Inspector** 🔥 | Web | `FastAPI` `Python` `HL7 v2` `Healthcare Integration` | [GitHub](https://github.com/ATTARAYOUB/hl7-inspector) |
+| **PassManager** | Full-Stack | `Python` `Django` `Bootstrap` `SQLite` `Cryptography` | [GitHub](https://github.com/ATTARAYOUB/PassManager-) |
+| **Gestion Bancaire** | Desktop | `Java` `Swing` `MySQL` `MVC` `JDBC` | [GitHub](https://github.com/ATTARAYOUB/Gestion-Bancaire) |
+| **Gestion Etudiants** | Desktop | `Python` `Tkinter` `MySQL` `CRUD` | [GitHub](https://github.com/ATTARAYOUB/Gestion_Etudiants) |
+| **PostWall** | Web | `Node.js` `Express` `SQLite` `JavaScript` `CSS` | [GitHub](https://github.com/ATTARAYOUB/PostWall) |
+| **TP09 Inscription Etudiants** | Desktop | `Python` `Tkinter` `SQLite` | [GitHub](https://github.com/ATTARAYOUB/TP09_InscriptionEtudiants) |
 
-- **Years in healthcare technology** — full years since the earliest verified healthcare role (Medical Expert Sarl, Jun 2022), calculated at runtime.
-- **Public repositories** — original (non-fork, non-archived) repositories from a GitHub API snapshot.
-- **Certifications** — only items marked `kind: "certification"`; training courses are excluded.
-- **Languages spoken** — the length of `profile.languages`.
+<p align="center">
+  <sub><em>More repositories: <a href="https://github.com/ATTARAYOUB?tab=repositories" style="color: #94a3b8;">github.com/ATTARAYOUB?tab=repositories</a></em></sub>
+</p>
 
-Refresh the GitHub snapshot after adding or removing repositories:
+## Professional Experience
 
-```bash
-npm run stats:github
-```
+**Medical Unit Maintenance Manager** — MHS — Morocco Healthcare Supplier  
+Feb 2023 - Present - Marrakech, Morocco  
+Healthcare technology maintenance and technical support at CHU Marrakech and across hospital pharmacy automation and medication management systems.
+- BD Rowa VMAX 160, Pyxis MedStation 3500/ES, and Prolog conveyor maintenance
+- Preventive and corrective maintenance: diagnostics, calibration, troubleshooting
+- Field service across Fès, Marrakech, and Agadir
+- Healthcare IT support, server administration, and HL7/CCE integration-related activities
 
-Set `GITHUB_TOKEN` to avoid anonymous API rate limits.
+**Biomedical Technician / IT Manager** — Medical Expert Sarl  
+Jun 2022 - Feb 2023 - Casablanca-Settat, Morocco  
+Medical and IT equipment maintenance, IT infrastructure management, and technical support.
+- Microsoft SQL Server and server administration
+- Hardware and software troubleshooting
+- Software application testing against organizational requirements
 
+**Founder — CoolWord Store** — Redbubble  
+Mar 2022 - Jun 2022 - Morocco  
+Original design store on Redbubble; product catalogue and creative direction.
 
-## Contact form configuration
+**Sales Advisor** — Kiabi  
+Aug 2021 - Apr 2022 - Ain Sebaa, Casablanca  
+Customer-facing sales with hands-on technical support for in-store systems.
 
-The contact form works in two modes:
+Earlier internships: Analyst-Programmer / Webmaster (METEC DIAGNOSTIC), Software Analyst-Programmer (MARSOUL INSTITUTE), Web Developer (REMORQUES EQUIPEMENTS).
 
-1. **Direct endpoint mode (recommended for production):** set `VITE_CONTACT_ENDPOINT` to a form endpoint (for example Formspree, Getform, or your own API). The form will POST JSON.
-2. **Email draft fallback (default):** if no endpoint is set, submitting validates the form and offers a prefilled email draft to `attar.ayoub@outlouk.com` instead of claiming the message was sent.
+## Education
 
-Create a local env file from the example:
+**Licence Professionnelle — Ingénierie Logicielle et Systèmes d'Information (ILSI)**  
+Université Ibn Tofaïl — Kénitra · 2025 — 2026 · Kénitra, Morocco  
+Software engineering, information systems, Java/JEE, web development, databases, cloud, and software architecture.
 
-```bash
-cp .env.example .env
-```
+**Specialized Technician Diploma in Computer Development**  
+ISTA NTIC 2 (OFPPT) · 2018 — 2020 · Casablanca, Morocco  
+Software development, programming fundamentals, databases, and information systems.
 
-Then set:
+**Baccalaureate in Experimental Sciences (SVT)**  
+Lycée Mohammed VI · 2017 — 2018 · Morocco
 
-```env
-VITE_CONTACT_ENDPOINT=https://your-form-endpoint.example.com
-```
+## Certifications
 
-> Never commit secrets. `.env` files are ignored by git.
+Documented credentials only. Training courses are listed separately and not counted as certifications.
 
-## Portfolio assistant (chatbot)
+- **Python Development Professional Certification** — Institute of Management, Technology and Finance · Dec 2025 · Credential ID: 8244129795AA
+- **Scrum Foundation Professional Certificate (SFPC)** — CertiProf International · Jan 2021
+- **Certificate of English Level 8** — Wall Street English · Jan 2020
+- **TCF TP — French Language Proficiency (B1)** — TCF Tout Public · Portfolio record
 
-The floating assistant is global, keyboard accessible, reduced-motion aware, and grounded in the same verified data as the site.
+## Links
 
-- `src/data/chatbotKnowledge.ts` — central verified knowledge base with source links.
-- `src/lib/chatbotRetrieval.ts` — local keyword/synonym retrieval for English, French, and Moroccan Darija, plus the honest missing-information fallback.
-- `src/services/chatbotService.ts` — calls `/api/chat`, enforces a client timeout, and falls back to local retrieval if the API is unavailable.
-- `functions/api/chat.ts` — Cloudflare Pages Function. Validates input, rate-limits per IP, calls the OpenAI Responses API with `store: false`, and never exposes the API key.
+<p align="center">
+  <a href="https://profile-ayoub.pages.dev/" style="margin: 0 1rem;">Portfolio</a>
+  <a href="https://www.linkedin.com/in/itsayoubattar/" style="margin: 0 1rem;">LinkedIn</a>
+  <a href="https://github.com/ATTARAYOUB" style="margin: 0 1rem;">GitHub</a>
+</p>
 
-### Configuration
-
-The chatbot has two modes:
-
-1. **AI mode (optional):** set a server-side `OPENAI_API_KEY`. The Pages Function calls the OpenAI Responses API and answers only from the retrieved portfolio context.
-2. **Local fallback (default):** with no key, answers still come from the verified local knowledge base. The UI clearly labels this mode.
-
-Environment variables (see `.env.example`):
-
-```env
-OPENAI_API_KEY=            # server-side secret, never VITE_
-OPENAI_MODEL=gpt-4o-mini   # optional
-CHAT_RATE_LIMIT_PER_MINUTE=10
-VITE_CHAT_ENDPOINT=        # optional override, defaults to /api/chat
-```
-
-Set `OPENAI_API_KEY` in the Cloudflare Pages dashboard (**Settings → Environment variables**, encrypted) or with:
-
-```bash
-npx wrangler pages secret put OPENAI_API_KEY
-```
-
-Never prefix the key with `VITE_`; Vite exposes `VITE_*` values to the browser. `.env.example` contains placeholders only.
-
-### Safety and privacy
-
-- Messages are validated (role, count, length) and capped at 10 turns / 1,000 characters each.
-- The function refuses unrelated questions and uses the exact fallback: “I don't have verified information about that yet. You can contact Ayoub directly for details.”
-- Rate limiting is an in-isolate sliding window (default 10 requests per IP per minute). For strict global limits across isolates, move the counter to Cloudflare KV or a Durable Object.
-- Conversations are not stored by the app, and OpenAI requests use `store: false`. Do not send confidential information through the chat.
-
-### Profile photo
-
-The authentic portrait is stored at `public/images/ayoub-attar-profile.jpg` and reused in the Hero, About, and assistant header with the alt text **“Ayoub Attar — professional profile photo”**. Replace that file only with Ayoub's real portrait; do not substitute stock or generated images.
-
-## Deploy to Cloudflare Pages
-
-1. Push the repository to GitHub.
-2. In Cloudflare Pages, create a new project from the `ATTAR-AYOUB/ATTAR-AYOUB` repository.
-3. Use these build settings:
-
-   - **Framework preset:** Vite
-   - **Build command:** `npm run build`
-   - **Build output directory:** `dist`
-   - **Node version:** 20 (recommended)
-
-4. (Optional) Add environment variable `VITE_CONTACT_ENDPOINT` in Cloudflare Pages settings.
-5. (Optional) Add the encrypted `OPENAI_API_KEY` secret (and optional `OPENAI_MODEL` / `CHAT_RATE_LIMIT_PER_MINUTE`) so the chatbot can use the AI backend.
-6. Deploy. The site is configured for `https://profile-ayoub.pages.dev/`.
-
-## Notes on content accuracy
-
-- Personal details, experience, education, and contact info are based on the existing public portfolio and Ayoub's public LinkedIn profile.
-- The MHS — Morocco Healthcare Supplier role and the TCF TP B1 certification were added from Ayoub's public LinkedIn profile and user-provided information.
-- Projects are based on real public GitHub repositories from [@ATTARAYOUB](https://github.com/ATTARAYOUB).
-- Project visuals are custom illustrative covers (not fake product screenshots). Replace with real screenshots in `public/assets/projects/` when available.
-
-## License
-
-Personal portfolio project. All personal content © Ayoub Attar.
+<p align="center">
+  © 2026 Ayoub Attar. Built with React, TypeScript, Vite, Tailwind CSS, and Framer Motion.
+</p>
