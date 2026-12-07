@@ -10,6 +10,8 @@
   --muted: #94a3b8;
   --accent: #3b82f6;
   --accent2: #22d3ee;
+  --accent3: #8b5cf6;
+  --accent4: #c084fc;
 }
 
 html {
@@ -64,6 +66,18 @@ body {
     opacity: 0.5;
     mix-blend-mode: overlay;
     pointer-events: none;
+  }
+  .gradient-premium {
+    background: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 50%, #c084fc 100%);
+  }
+  .gradient-subtle {
+    background: linear-gradient(135deg, rgba(59,130,246,0.12) 0%, rgba(139,92,246,0.08) 50%, rgba(192,132,252,0.06) 100%);
+  }
+  .text-gradient {
+    background: linear-gradient(to right, #3b82f6, #8b5cf6, #c084fc);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
   }
 }
 

@@ -1,8 +1,8 @@
 ﻿import { Reveal, SectionHeading } from "../components/ui/Reveal";
 import { skillGroups } from "../data/skills";
-import { Code2, Database, Wrench, Cpu, PanelsTopLeft, HeartPulse } from "lucide-react";
+import { Code2, Database, Cpu, PanelsTopLeft, HeartPulse, Monitor, Server, Settings } from "lucide-react";
 
-const icons = [HeartPulse, PanelsTopLeft, Code2, Database, Wrench, Cpu];
+const icons = [Code2, Monitor, Server, Database, HeartPulse, PanelsTopLeft, Cpu, Settings];
 
 export function Skills() {
   return (

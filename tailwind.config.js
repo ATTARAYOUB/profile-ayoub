@@ -9,6 +9,8 @@ export default {
         card: "#111827",
         accent: "#3B82F6",
         accent2: "#22D3EE",
+        accent3: "#8B5CF6",
+        accent4: "#C084FC",
         ink: "#F8FAFC",
         muted: "#94A3B8",
       },

@@ -117,4 +117,25 @@ export const projects: Project[] = [
     image: "/assets/projects/tp09.svg",
     imageAlt: "TP09 Inscription Etudiants project illustration showing a form interface",
   },
+  {
+    slug: "hl7-inspector",
+    title: "HL7 Inspector",
+    tagline: "HL7 v2 inspector, validator, and converter.",
+    description:
+      "A FastAPI-based toolkit for inspecting, validating, and converting HL7 v2 healthcare messages. Built to support healthcare integration and system interoperability work.",
+    problem:
+      "Healthcare systems exchange HL7 v2 messages that must be inspected, validated, and converted during integration, testing, and troubleshooting.",
+    features: [
+      "Inspect HL7 v2 message structure and segments",
+      "Validate message types and trigger events",
+      "Convert messages between formats",
+      "FastAPI-backed API with clear endpoints",
+    ],
+    stack: ["FastAPI", "Python", "HL7 v2", "Healthcare Integration"],
+    category: "Web",
+    repo: "https://github.com/ATTARAYOUB/hl7-inspector",
+    image: "/assets/projects/hl7-inspector.svg",
+    imageAlt: "HL7 Inspector project illustration showing a healthcare message validation interface",
+    highlight: true,
+  },
 ];

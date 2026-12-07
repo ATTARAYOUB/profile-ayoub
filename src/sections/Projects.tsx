@@ -10,7 +10,7 @@ type Filter = (typeof filters)[number];
 function ProjectCard({ project, onOpen }: { project: Project; onOpen: (p: Project) => void }) {
   return (
     <Reveal className="h-full">
-      <article className="group h-full flex flex-col rounded-2xl border border-white/10 bg-white/[0.02] overflow-hidden hover:border-accent/30 transition-all duration-300">
+      <article className={`group h-full flex flex-col rounded-2xl border ${project.highlight ? "border-accent3/50" : "border-white/10"} bg-white/[0.02] overflow-hidden hover:border-accent/30 transition-all duration-300`}>
         <button
           onClick={() => onOpen(project)}
           className="relative aspect-[16/10] overflow-hidden bg-base text-left"
@@ -27,6 +27,11 @@ function ProjectCard({ project, onOpen }: { project: Project; onOpen: (p: Projec
             <span className="px-3 py-1 rounded-full bg-base/70 backdrop-blur border border-white/10 font-mono text-[10px] tracking-[0.16em] uppercase text-ink/85">
               {project.category}
             </span>
+            {project.highlight && (
+              <span className="px-3 py-1 rounded-full bg-accent3/20 backdrop-blur border border-accent3/40 font-mono text-[10px] tracking-[0.16em] uppercase text-accent3">
+                Featured
+              </span>
+            )}
           </div>
           <span className="absolute top-4 right-4 px-3 py-1 rounded-full bg-base/70 backdrop-blur border border-white/10 font-mono text-[10px] tracking-[0.16em] uppercase text-muted">
             Illustration

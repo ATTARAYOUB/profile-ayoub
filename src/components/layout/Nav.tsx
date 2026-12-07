@@ -134,8 +134,8 @@ export function Nav() {
       <div
         id="mobile-nav"
         aria-hidden={!open}
-        className={`md:hidden overflow-hidden border-t border-white/5 bg-base/95 backdrop-blur-xl transition-all duration-300 ${
-          open ? "max-h-96" : "max-h-0 border-transparent"
+        className={`md:hidden overflow-y-auto border-t border-white/5 bg-base/95 backdrop-blur-xl transition-all duration-300 ${
+          open ? "max-h-[calc(100vh-4.5rem)]" : "max-h-0 border-transparent"
         }`}
       >
         <ul className="px-5 py-4 flex flex-col">

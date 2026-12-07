@@ -114,6 +114,14 @@ export function Hero() {
                 ATTAR<span className="text-accent">.</span>
               </span>
             </motion.h1>
+            <motion.p
+              initial={reduce ? false : { opacity: 0, y: 16 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.6, delay: 0.18, ease: [0.22, 1, 0.36, 1] }}
+              className="mt-4 font-mono text-sm sm:text-base text-accent2 tracking-wider uppercase"
+            >
+              Full-Stack Developer &nbsp;·&nbsp; Healthcare IT &amp; Medical Technology
+            </motion.p>
 
             <motion.div
               initial={reduce ? false : { opacity: 0, y: 20 }}
@@ -153,7 +161,7 @@ export function Hero() {
                 }}
                 className="group inline-flex items-center gap-3 rounded-full bg-ink text-base px-7 py-3.5 text-[14px] font-semibold hover:bg-white transition-colors"
               >
-                Explore my work
+                View Projects
                 <ArrowDownRight size={16} className="transition-transform group-hover:translate-x-0.5 group-hover:translate-y-0.5" />
               </a>
               <a
@@ -164,7 +172,7 @@ export function Hero() {
                 }}
                 className="inline-flex items-center gap-2.5 rounded-full border border-white/15 bg-white/[0.02] px-7 py-3.5 text-[14px] font-medium text-ink hover:border-accent/50 hover:bg-accent/10 transition-all"
               >
-                Get in touch
+                Contact Me
               </a>
             </motion.div>
 
