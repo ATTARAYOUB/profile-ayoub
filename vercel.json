@@ -1,16 +1,14 @@
 {
-  "build": "tsc -b && vite build",
-  "output": "dist",
   "framework": "vite",
   "headers": [
     {
       "source": "/(.*)",
       "headers": [
-        "Cache-Control: public, max-age=0"
+        { "key": "Cache-Control", "value": "public, max-age=0" }
       ]
     }
   ],
-  "redirects": [
-    { "source": "/(.*)", "destination": "/index.html", "status": 200 }
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/index.html" }
   ]
 }
