@@ -7,7 +7,7 @@ Casablanca, Morocco · Open to opportunities
 [Portfolio](https://profile-ayoub.pages.dev/) ·
 [LinkedIn](https://www.linkedin.com/in/itsayoubattar/) ·
 [GitHub](https://github.com/ATTARAYOUB) ·
-[Email](mailto:attar.ayoub@outlouk.com)
+[Email](mailto:attar.ayoub@outlook.com)
 
 ## About
 

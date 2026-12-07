@@ -4,7 +4,7 @@
   brand: "EAGLE1ST",
   title: "Healthcare Technology Specialist & Software Developer",
   location: "Casablanca, Morocco",
-  email: "attar.ayoub@outlouk.com",
+  email: "attar.ayoub@outlook.com",
   phone: "+212 6 20 83 40 63",
   github: "https://github.com/ATTARAYOUB",
   githubLabel: "github.com/ATTARAYOUB",
